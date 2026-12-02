@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Detours/vc/Detours.vcxproj" Id="37489709-8054-4903-9c49-a79846049fc9">
+    <BuildType Solution="Debug|*" Project="DebugMDd" />
+    <BuildType Solution="Release|*" Project="ReleaseMD" />
+  </Project>
+  <Project Path="DllToInject/DllToInject.vcxproj" Id="e6610d25-7b73-4981-af71-bb441cc92757" />
+  <Project Path="hw_two_sys/hw_two_sys.vcxproj" Id="a8aa4951-c002-4440-a97e-7d224e7fea19" />
+  <Project Path="InjectorIntoTestApp/InjectorIntoTestApp.vcxproj" Id="fa995c5f-10a3-434c-9801-326999e24baa" />
+</Solution>
